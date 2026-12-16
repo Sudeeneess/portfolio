@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sudeeneess.github.io/portfolio/sitemap.xml
