@@ -1,4 +1,3 @@
-# Portfolio — Valeria Pleskova
-Static portfolio. Open index.html or deploy the main branch root using GitHub Pages.
+# Portfolio V11
 
-Plugin repository links can be added after source publication. Personal game assets and private documents are excluded.
+Replace files in existing repository. Google Drive and updated resume links are pending. Remove obsolete assets/documents/chatty-use-cases.pdf from working tree if present.
