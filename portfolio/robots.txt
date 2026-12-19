@@ -1,0 +1,10 @@
+# Advisory only. Effective only as /robots.txt at the domain root.
+# Let search engines fetch HTML and see its noindex directive.
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+Disallow: /portfolio/
