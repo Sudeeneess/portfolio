@@ -12,3 +12,5 @@ dist/
 *.p12
 *.pfx
 *.log
+
+SECURITY_REVIEW.md
